@@ -1,1 +1,23 @@
+html{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2,h1{
+    color:white;
+}
+h1{
+    text-align:center;
+     text-shadow: 3px  0px 0px black,
+               0px  3px 0px black,
+              -3px  0px 0px black,
+               0px -3px 0px black;
+}
 
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url("./photos/ab58961e367a78a7b34e520d989b3f28.jpg") center center / cover no-repeat fixed;
+}
+
+.albums {
+
+}
